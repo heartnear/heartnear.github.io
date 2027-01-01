@@ -1,14 +1,29 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="support-endpoint" content="">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://mjhkdmbszlyhcztkgrxc.supabase.co; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="support-endpoint" content="https://mjhkdmbszlyhcztkgrxc.supabase.co/functions/v1/public-form">
 <title>الدعم · HeartNear</title><meta name="description" content="HeartNear تطبيق تعارف للبالغين. الخصوصية والشروط والأمان والدعم."><link rel="icon" href="../icon.png"><link rel="stylesheet" href="../style.css"></head>
 <body><header><div class="wrap"><a class="brand" href="index.html"><img src="../icon.png" width="36" height="36" alt=""><span>HeartNear</span></a><a class="lang" lang="en" href="../en/support.html">English</a></div></header>
 <nav aria-label="الصفحات"><div class="wrap"><ul><li><a href="privacy.html">الخصوصية</a></li><li><a href="terms.html">الشروط</a></li><li><a href="community.html">قواعد المجتمع</a></li><li><a href="safety.html">الأمان</a></li><li><a href="delete-account.html">حذف الحساب</a></li><li><a href="support.html" aria-current=page>الدعم</a></li></ul></div></nav><main><div class="wrap">
-<h1>الدعم</h1><p><strong>التطبيق غير متاح بعد.</strong> تُفتح النماذج في صفحة الدعم عند إطلاقه.</p>
-<p><strong>عند الخطر المباشر اتصل أولاً برقم الطوارئ في بلدك.</strong> لسنا خدمة طوارئ.</p><h2 id="remove-image">إزالة صورة خاصة لي</h2><p><strong>التطبيق غير متاح بعد.</strong> تُفتح النماذج في صفحة الدعم عند إطلاقه.</p><h2>إجابات سريعة</h2><ul><li><strong>الإبلاغ عن شخص أو حظره:</strong> افتح الملف أو المحادثة واضغط النقاط الثلاث في الأعلى، ثم اختر الإبلاغ أو الحظر. وللإبلاغ عن صورة أو رسالة واحدة، افتح الصورة أو اضغط مطولاً على الرسالة. الأمر مجاني وسري.</li></ul>
+<h1>الدعم</h1><p class="lead">اكتب لنا هنا، سواء كان لديك حساب أم لا.</p><p><strong>عند الخطر المباشر اتصل أولاً برقم الطوارئ في بلدك.</strong> لسنا خدمة طوارئ.</p><p>قد يساعدنا Claude، وهو ذكاء اصطناعي من Anthropic، في قراءة ما ترسله هنا والرد عليه. وتشرح <a href="privacy.html">سياسة الخصوصية</a> ذلك.</p>
+<h2 id="contact">تواصل معنا</h2>
+<form data-action="support"><label for="topic">الموضوع</label><select id="topic" name="topic" required><option value="problem">شيء لا يعمل، أو أي أمر آخر</option><option value="account">الحساب أو تسجيل الدخول</option><option value="safety">الأمان، أو شخص دون 18 سنة</option><option value="privacy">بياناتي وحقوق الخصوصية</option></select>
+<label for="message">الرسالة</label><textarea id="message" name="message" maxlength="2000" required></textarea>
+<p class="hint">لا ترسل كلمات مرور أو وثائق هوية أو بيانات بنكية.</p><button>إرسال الرسالة</button><p class="status" role="status"></p></form>
+<h2 id="remove-image">إزالة صورة خاصة لي</h2><p>استخدم هذا النموذج إذا وُجدت على HeartNear صورة خاصة أو جنسية لك، حقيقية أو مصنوعة ببرامج، دون موافقتك. لا تحتاج إلى حساب. نزيلها، والنسخ المطابقة التي يمكننا العثور عليها، خلال 48 ساعة من الطلب المكتمل.</p>
+<form data-action="remove-image"><label for="where">أين الصورة؟</label><textarea id="where" name="message" maxlength="2000" required></textarea>
+<p class="hint">مثل اسم الملف والمدينة ووصف ما في الصورة. لا ترسل الصورة نفسها.</p>
+<label for="signature">اسمك الكامل بمثابة توقيعك</label><input id="signature" name="signature" maxlength="100" autocomplete="name" required>
+<label for="reply">كيف نتواصل معك؟</label><input id="reply" name="contact" maxlength="200" required><p class="hint">بريد إلكتروني أو رقم هاتف. نستخدمه لهذا الطلب فقط.</p>
+<label class="check"><input type="checkbox" name="statement" value="yes" required><span>أعتقد بصدق أن هذه الصورة نُشرت دون موافقة الشخص الظاهر فيها، وأنا هذا الشخص أو مخوّل بالتصرف نيابة عنه.</span></label>
+<button>طلب الإزالة</button><p class="status" role="status"></p></form>
+<h2 id="answer">اقرأ ردنا</h2><p>بعد إرسال أي نموذج تحصل على رمز. أدخله هنا لترى حالة الطلب وردنا.</p>
+<form data-action="status"><label for="reference">الرمز</label><input id="reference" name="reference" maxlength="64" autocomplete="off" spellcheck="false" dir="ltr" required>
+<button>عرض الحالة</button><p class="status" role="status"></p></form>
+<h2>إجابات سريعة</h2><ul><li><strong>الإبلاغ عن شخص أو حظره:</strong> افتح الملف أو المحادثة واضغط النقاط الثلاث في الأعلى، ثم اختر الإبلاغ أو الحظر. وللإبلاغ عن صورة أو رسالة واحدة، افتح الصورة أو اضغط مطولاً على الرسالة. الأمر مجاني وسري.</li></ul>
 <ul><li><strong>نسيت كلمة المرور:</strong> المتابعة بالبريد الإلكتروني، ثم «مستخدم جديد أو نسيت كلمة المرور؟». نرسل إليك رمزاً.</li></ul>
 <ul><li><strong>حذف حسابك:</strong> اتبع <a href="delete-account.html">هذه الخطوات</a>.</li></ul>
 <ul><li><strong>الحصول على نسخة من بياناتك:</strong> الإعدادات، الحساب، نسخة البيانات.</li></ul>
 <ul><li><strong>الاعتراض على قرار:</strong> سجّل الدخول واستخدم الاعتراض الأمني.</li></ul>
 <ul><li><strong>أخذ استراحة:</strong> الإعدادات، الخصوصية، إخفاء الملف أو إظهاره.</li></ul>
+<script type="application/json" id="strings">{"sending": "جارٍ الإرسال…", "checking": "جارٍ التحقق…", "sent": "وصلتنا رسالتك. احتفظ بهذا الرمز لقراءة ردنا: %s", "received": "وصلنا طلبك. لا يوجد رد بعد.", "closed": "هذا الطلب مغلق.", "missing": "لم نجد هذا الرمز. تحقق منه وحاول مرة أخرى.", "limit": "محاولات كثيرة. حاول مرة أخرى لاحقاً.", "failed": "لم يتم الإرسال. راجع ما كتبته وحاول مرة أخرى.", "unsure": "لا نعرف هل وصلتنا رسالتك. اضغط إرسال مرة أخرى دون تغيير أي شيء، ولن تُرسل مرتين. وإذا كانت قد وصلت فهذا الرمز يفتح ردنا: %s", "unread": "تعذر التحقق الآن. تأكد من الاتصال وحاول مرة أخرى."}</script><script src="../support.js" defer></script>
 </div></main><footer><div class="wrap">HeartNear للبالغين 18 سنة فأكثر.</div></footer></body></html>

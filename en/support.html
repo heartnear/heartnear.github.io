@@ -1,14 +1,29 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="support-endpoint" content="">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://mjhkdmbszlyhcztkgrxc.supabase.co; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="support-endpoint" content="https://mjhkdmbszlyhcztkgrxc.supabase.co/functions/v1/public-form">
 <title>Support · HeartNear</title><meta name="description" content="HeartNear, a dating app for adults. Privacy, terms, safety and support."><link rel="icon" href="../icon.png"><link rel="stylesheet" href="../style.css"></head>
 <body><header><div class="wrap"><a class="brand" href="index.html"><img src="../icon.png" width="36" height="36" alt=""><span>HeartNear</span></a><a class="lang" lang="ar" href="../ar/support.html">العربية</a></div></header>
 <nav aria-label="Pages"><div class="wrap"><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="community.html">Community</a></li><li><a href="safety.html">Safety</a></li><li><a href="delete-account.html">Delete account</a></li><li><a href="support.html" aria-current=page>Support</a></li></ul></div></nav><main><div class="wrap">
-<h1>Support</h1><p><strong>The app is not available yet.</strong> The forms on the support page open when it launches.</p>
-<p><strong>In immediate danger, call your local emergency number first.</strong> We are not an emergency service.</p><h2 id="remove-image">Remove a private image of me</h2><p><strong>The app is not available yet.</strong> The forms on the support page open when it launches.</p><h2>Quick answers</h2><ul><li><strong>Report or block someone:</strong> open the profile or chat, tap the three dots at the top and choose Report or Block. For one photo or message, open the photo or hold the message. It is free and private.</li></ul>
+<h1>Support</h1><p class="lead">Write to us here, with or without an account.</p><p><strong>In immediate danger, call your local emergency number first.</strong> We are not an emergency service.</p><p>Claude, an artificial intelligence made by Anthropic, may help us read and answer what you send here. The <a href="privacy.html">privacy policy</a> explains how.</p>
+<h2 id="contact">Contact us</h2>
+<form data-action="support"><label for="topic">Topic</label><select id="topic" name="topic" required><option value="problem">Something is not working, or anything else</option><option value="account">Account or sign-in</option><option value="safety">Safety, or a person under 18</option><option value="privacy">My data and privacy rights</option></select>
+<label for="message">Message</label><textarea id="message" name="message" maxlength="2000" required></textarea>
+<p class="hint">Please do not send passwords, ID or bank details.</p><button>Send message</button><p class="status" role="status"></p></form>
+<h2 id="remove-image">Remove a private image of me</h2><p>Use this form if a private or sexual image of you, real or made with software, is on HeartNear without your consent. You do not need an account. We remove it, and identical copies we can find, within 48 hours of a valid request.</p>
+<form data-action="remove-image"><label for="where">Where is the image?</label><textarea id="where" name="message" maxlength="2000" required></textarea>
+<p class="hint">For example the profile name, the city, and what the image shows. Do not send the image itself.</p>
+<label for="signature">Your full name, as your signature</label><input id="signature" name="signature" maxlength="100" autocomplete="name" required>
+<label for="reply">How can we reach you?</label><input id="reply" name="contact" maxlength="200" required><p class="hint">An email address or phone number. We use it only for this request.</p>
+<label class="check"><input type="checkbox" name="statement" value="yes" required><span>I honestly believe that this image was shared without the consent of the person in it, and I am that person or allowed to act for them.</span></label>
+<button>Ask for removal</button><p class="status" role="status"></p></form>
+<h2 id="answer">Read our answer</h2><p>After you send a form you get a code. Enter it here to see the status and our answer.</p>
+<form data-action="status"><label for="reference">Code</label><input id="reference" name="reference" maxlength="64" autocomplete="off" spellcheck="false" dir="ltr" required>
+<button>Check status</button><p class="status" role="status"></p></form>
+<h2>Quick answers</h2><ul><li><strong>Report or block someone:</strong> open the profile or chat, tap the three dots at the top and choose Report or Block. For one photo or message, open the photo or hold the message. It is free and private.</li></ul>
 <ul><li><strong>Forgot your password:</strong> Continue with email, then “New here, or forgot your password?”. We send you a code.</li></ul>
 <ul><li><strong>Delete your account:</strong> follow <a href="delete-account.html">these steps</a>.</li></ul>
 <ul><li><strong>Get a copy of your data:</strong> Settings, Account, Data export.</li></ul>
 <ul><li><strong>Appeal a decision:</strong> sign in and use Safety appeal.</li></ul>
 <ul><li><strong>Take a break:</strong> Settings, Privacy, Hide or show profile.</li></ul>
+<script type="application/json" id="strings">{"sending": "Sending…", "checking": "Checking…", "sent": "We received your message. Keep this code to read our answer: %s", "received": "We received it. There is no answer yet.", "closed": "This request is closed.", "missing": "We could not find that code. Check it and try again.", "limit": "Too many attempts. Please try again later.", "failed": "It was not sent. Check what you wrote and try again.", "unsure": "We do not know whether it arrived. Press send again without changing anything: it will not be sent twice. If it did arrive, this code opens our answer: %s", "unread": "We could not check it now. Check your connection and try again."}</script><script src="../support.js" defer></script>
 </div></main><footer><div class="wrap">HeartNear is for adults aged 18 and over.</div></footer></body></html>
